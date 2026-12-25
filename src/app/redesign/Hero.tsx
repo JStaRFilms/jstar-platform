@@ -1169,7 +1169,7 @@ export default function Hero({ projects = selectedWork }: { projects?: readonly 
         <span ref={scrollMeter} className={styles.scrollMeter} aria-hidden="true" />
         <div ref={stage} className={styles.stage} inert={teamCovered && galleryState.mode === 'browse'} onPointerMove={() => wakeSound()}>
           <div className={styles.introduction}>
-            <p className={styles.eyebrow}>Two ways to move people.</p>
+            <p className={styles.eyebrow}>From Abuja, in frames and code.</p>
             <h1 className={styles.wordmark}>
               <span className={styles.srOnly}>{OPENING_LINE} {STUDIOS_LINE}</span>
               <span ref={firstLine} className={styles.firstLine} aria-hidden="true"

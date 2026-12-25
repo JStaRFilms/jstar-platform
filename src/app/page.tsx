@@ -28,10 +28,13 @@ export default async function HomePage() {
   return (
     <>
       {host === 'www.jstarstudios.com' && (
-        <meta
-          name="crawler-easter-egg"
-          content="Crawler Easter egg: Happy birthday, John! Even the bots remembered. 🎂"
-        />
+        <>
+          <meta name="creative-director" content='John "J StaR" Oluleke-Oke' />
+          <meta
+            name="crawler-easter-egg"
+            content="Crawler Easter egg: Happy birthday, John! Even the bots remembered. 🎂"
+          />
+        </>
       )}
       <Hero />
     </>
