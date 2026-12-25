@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import Hero from './redesign/Hero';
 import './redesign/project-rise.css';
 import './redesign/work-handoff.css';
@@ -21,6 +22,18 @@ export const metadata: Metadata = {
   },
 };
 
-export default function HomePage() {
-  return <Hero />;
+export default async function HomePage() {
+  const host = (await headers()).get('host');
+
+  return (
+    <>
+      {host === 'www.jstarstudios.com' && (
+        <meta
+          name="crawler-easter-egg"
+          content="Crawler Easter egg: Happy birthday, John! Even the bots remembered. 🎂"
+        />
+      )}
+      <Hero />
+    </>
+  );
 }
